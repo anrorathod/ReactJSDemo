@@ -1,0 +1,16 @@
+/* Remove Bootstrap default validation icon */
+.form-control.is-invalid,
+.form-control:invalid {
+  background-image: none !important;
+}
+
+/* Also remove padding added for icon */
+.form-control.is-invalid {
+  padding-right: 0.75rem !important;
+}
+
+.form-control.is-invalid {
+  background-image: none !important;
+  padding-right: 0.75rem !important;
+}
+
